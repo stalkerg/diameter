@@ -1,0 +1,11 @@
+# Build artifacts
+/build/
+/target/
+**/target/
+
+# Local virtual environments
+**/.venv/
+
+# Local logs / editor noise
+*.log
+.DS_Store
